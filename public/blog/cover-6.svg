@@ -1,0 +1,13 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#16f2b3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#0d1224"/>
+  <rect width="800" height="450" fill="url(#g6)" opacity="0.18"/>
+  <circle cx="700" cy="80" r="120" fill="url(#g6)" opacity="0.35"/>
+  <circle cx="90" cy="380" r="150" fill="url(#g6)" opacity="0.25"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#ffffff">My First React Project</text>
+</svg>
